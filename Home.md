@@ -1,4 +1,3 @@
-Vertex-Notes!
 ![](https://cdn-icons-png.flaticon.com/128/4165/4165911.png)
 Vertex Notes is a easy note-taking application that allows you to organize your thoughts, ideas, and important information with ease. Whether you're a student, professional, or just someone who loves keeping things organized, Vertex Notes provides you with the tools you need to stay on top of your notes and tasks.
 
